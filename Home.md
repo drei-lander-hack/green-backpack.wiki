@@ -1,6 +1,6 @@
 # Der Grüne Rucksack
 
-[## Linksammlung](links)
+## [Linksammlung](links)
 
 ## Unser Produkt
 
