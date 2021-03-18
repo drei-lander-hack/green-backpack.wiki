@@ -1,0 +1,1 @@
+Die User Jobs sind die Dinge, die unsere Nutzer:innen tun wollen, um ein bestimmtes Ziel zu erreichen. Sie sind die Grundlage für Stories, die wir umsetzen wollen.
