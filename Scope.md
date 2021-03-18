@@ -1,0 +1,1 @@
+Hier schreiben wir auf, was wir gern umsetzen wollen. Nach der Priorisierung tragen wir die einzelnen Tasks im [Projekt-Board](https://github.com/drei-lander-hack/green-backpack/projects/1) ein, in dem wir den Fortschritt tracken.
