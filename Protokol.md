@@ -13,7 +13,7 @@ Lösungsansätze: Was-wäre-wenn-Szenarien und wieviel CO2 mit einer Massnahme g
 
 **Pendenzen** bis zum nächsten Meeting:
 * Links zu CO2-Rechnern auf GitHub durchschauen, selbst nach weiteren CO2-Rechnern suchen.
-* Bahninterne Projekte suchen, wenn möglich Ansprechpartner finden
+* Bahninterne Projekte suchen, wenn möglich Ansprechpartner finden  
 (siehe auch Projektboard)
 
 > Darf gerne noch ergänzt werden :)
