@@ -11,6 +11,8 @@
 * WWF: https://www.wwf.de/themen-projekte/klima-energie/wwf-klimarechner/
 * Quarks: https://www.quarks.de/umwelt/klimawandel/co2-rechner-fuer-auto-flugzeug-und-co/
 
+* Mobilität: https://www.mobitool.ch/
+
 ## Daten- und Informationsquellen
 
 * https://appsource.microsoft.com/en-us/product/power-bi/coi-sustainability.sustainability_dashboard
