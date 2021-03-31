@@ -7,4 +7,4 @@
 - [Personas](personas)
 - [User Jobs](user-jobs)
 - [Funktionsumfang](scope)
-- [Protokolle](protokol)
+- [Protokolle](protokolle)
