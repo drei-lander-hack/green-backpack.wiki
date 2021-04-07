@@ -34,4 +34,4 @@
 * Burogeräte: Elektrische Geräte ganz abschalten und nicht nur Stand-by-Modus, Geräte möglichst lange verwenden (auch nachdem sie abgeschrieben sind), möglichst wenige Seiten ausdrucken: https://www.energybox.ch/(S(pxei0h330obgfv4kgtimmtv0))/sbc/standbycheck.aspx
 
 
-* Berufsspezifische Massnahmen: Lokführer:innen fahren vorausschauend, Informatiker:innen dimensionieren Serverleistungen möglichst klein (?), Immobilienverwaltung wählt für Renovation / Neubau gebrauchte Fenster und Recyclingbeton...
+* Berufsspezifische Massnahmen: Lokführer:innen fahren vorausschauend, Informatiker:innen dimensionieren Serverleistungen möglichst klein (?), Immobilienverwaltung wählt für Renovation / Neubau gebrauchte Fenster und Recyclingbeton... (Gibt bei der SBB bereits Schulungen für energiesparende Fahrweise von Zügen, damit können jährlich 1500 t CO2-Emissionen gespart werden).
