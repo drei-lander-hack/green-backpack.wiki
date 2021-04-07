@@ -25,3 +25,8 @@
 * Data on CO2 and greenhouse gas emissions by Our World in Data https://github.com/owid/co2-data
 * Calculate your carbon footprint easily using a command line interface (.PDF report) https://github.com/protea-earth/carbon_footprint
 * Explore CO2 emissions by country and year https://github.com/AbdelkhalekESI/CO2-Dashboard
+
+## Einsparmöglichkeiten von CO2
+
+* Mobilität: Für Arbeitsweg öV oder Velo anstatt Auto verwenden, einige Tage im Home Office arbeiten + Geschäftssitzungen online anstatt vor Ort durchführen
+* 
