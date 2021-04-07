@@ -1,3 +1,11 @@
+# 07.03.2021
+
+Wir haben uns diesmal den Canvas vorgenommen, da in der kommenden Woche die Zwischenpräsentation bevorsteht. Der Canvas sollte idealerweise noch in dieser Woche, spätestens am kommenden Dienstag abgegeben werden.
+
+Bei der Diskussion sind wir auf den Gedanken gekommen, uns auf die Datensammlung zu fokussieren und Informationen zu CO2-Emmissionen in Scope 3 als API bereit zu stellen. Zu jeder Kategorie könnten Varianten angeboten werden.
+
+Die Ableitung individueller Emmissionen von Mitarbeitenden und die Gamifizierung zur individuellen Emmissions-Reduktion stellen wir als mögliches Erweiterungsziel hinten an, und würden höchstens eine beispielhafte, sehr einfache Implementierung im Rahmen des Hackathons abbilden.
+
 # 31.03.2021
 
 Wir wollen uns auf Scope 3 und die Individuen begrenzen, weil Scope 1 & 2 bereits durch "professionelle" Projekte intensiv bearbeitet wird.
