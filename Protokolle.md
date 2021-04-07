@@ -6,6 +6,8 @@ Bei der Diskussion sind wir auf den Gedanken gekommen, uns auf die Datensammlung
 
 Die Ableitung individueller Emmissionen von Mitarbeitenden und die Gamifizierung zur individuellen Emmissions-Reduktion stellen wir als mögliches Erweiterungsziel hinten an, und würden höchstens eine beispielhafte, sehr einfache Implementierung im Rahmen des Hackathons abbilden.
 
+Zuletzt hatten wir noch ein kurzes Gespräch mit Felix Gorissen, der als Mitgründer des Digital Trainee Start-ups "impactive" an einer nahe gelegenen Idee arbeitet und an einer Zusammenarbeit interessiert ist.
+
 # 31.03.2021
 
 Wir wollen uns auf Scope 3 und die Individuen begrenzen, weil Scope 1 & 2 bereits durch "professionelle" Projekte intensiv bearbeitet wird.
