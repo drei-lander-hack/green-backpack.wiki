@@ -30,7 +30,7 @@
 
 * Mobilität: Für Arbeitsweg öV oder Velo anstatt Auto verwenden, einige Tage im Home Office arbeiten + Geschäftssitzungen online anstatt vor Ort durchführen
 * Essen: Bei Verpflegung saisonale, lokale, vegetarische, oder vegane Menüs bevorzugen, Foodwaste verhindern
-* Gebäude: Raumtemperatur optimal einstellen, Stosslüften anstatt gekippte Fenster, Belichtung nur wenn benötigt einschalten, 
+* Gebäude: Raumtemperatur optimal einstellen, Stosslüften anstatt gekippte Fenster, Belichtung nur wenn benötigt einschalten: https://erneuerbarheizen.ch/heizkostenrechner/ https://www.energieschweiz.ch/haushalt/heizen/
 * Geräte: Elektrische Geräte ganz abschalten und nicht nur Stand-by-Modus, Geräte möglichst lange verwenden (auch nachdem sie abgeschrieben sind)
 
 * Berufsspezifische Massnahmen: Lokführer:innen fahren vorausschauend, Informatiker:innen dimensionieren Serverleistungen möglichst klein (?), Immobilienverwaltung wählt für Renovation / Neubau gebrauchte Fenster und Recyclingbeton...
