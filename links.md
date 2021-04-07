@@ -31,6 +31,7 @@
 * Mobilität: Für Arbeitsweg öV oder Velo anstatt Auto verwenden, einige Tage im Home Office arbeiten + Geschäftssitzungen online anstatt vor Ort durchführen
 * Essen: Bei Verpflegung saisonale, lokale, vegetarische, oder vegane Menüs bevorzugen, Foodwaste verhindern
 * Gebäude: Raumtemperatur optimal einstellen, Stosslüften anstatt gekippte Fenster, Belichtung nur wenn benötigt einschalten: https://erneuerbarheizen.ch/heizkostenrechner/ https://www.energieschweiz.ch/haushalt/heizen/
-* Geräte: Elektrische Geräte ganz abschalten und nicht nur Stand-by-Modus, Geräte möglichst lange verwenden (auch nachdem sie abgeschrieben sind): https://www.energybox.ch/(S(pxei0h330obgfv4kgtimmtv0))/sbc/standbycheck.aspx 
+* Burogeräte: Elektrische Geräte ganz abschalten und nicht nur Stand-by-Modus, Geräte möglichst lange verwenden (auch nachdem sie abgeschrieben sind), möglichst wenige Seiten ausdrucken: https://www.energybox.ch/(S(pxei0h330obgfv4kgtimmtv0))/sbc/standbycheck.aspx
+
 
 * Berufsspezifische Massnahmen: Lokführer:innen fahren vorausschauend, Informatiker:innen dimensionieren Serverleistungen möglichst klein (?), Immobilienverwaltung wählt für Renovation / Neubau gebrauchte Fenster und Recyclingbeton...
