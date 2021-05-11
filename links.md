@@ -18,6 +18,7 @@
 * https://appsource.microsoft.com/en-us/product/power-bi/coi-sustainability.sustainability_dashboard
 * https://de.statista.com/statistik/daten/studie/167877/umfrage/co-emissionen-nach-laendern-je-einwohner/
 * https://ourworldindata.org/co2-and-other-greenhouse-gas-emissions
+* [Endenergieverbrauch des öffentlichen Verkehrs Wien](https://www.data.gv.at/katalog/dataset/773d0aa1-507e-4b94-abfd-b6d236e01452)
 
 ## OpenSource Projekte
 
