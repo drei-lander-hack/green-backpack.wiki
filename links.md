@@ -26,6 +26,7 @@
 * Data on CO2 and greenhouse gas emissions by Our World in Data https://github.com/owid/co2-data
 * Calculate your carbon footprint easily using a command line interface (.PDF report) https://github.com/protea-earth/carbon_footprint
 * Explore CO2 emissions by country and year https://github.com/AbdelkhalekESI/CO2-Dashboard
+* https://github.com/ryanphung/carbon-estimator
 
 ## Einsparmöglichkeiten von CO2
 
@@ -33,6 +34,6 @@
 * Essen: Bei Verpflegung saisonale, lokale, vegetarische, oder vegane Menüs bevorzugen, Foodwaste verhindern
 * Gebäude: Raumtemperatur optimal einstellen, Stosslüften anstatt gekippte Fenster, Belichtung nur wenn benötigt einschalten: https://erneuerbarheizen.ch/heizkostenrechner/ https://www.energieschweiz.ch/haushalt/heizen/
 * Burogeräte: Elektrische Geräte ganz abschalten und nicht nur Stand-by-Modus, Geräte möglichst lange verwenden (auch nachdem sie abgeschrieben sind), möglichst wenige Seiten ausdrucken: https://www.energybox.ch/(S(pxei0h330obgfv4kgtimmtv0))/sbc/standbycheck.aspx
-
+* http://shrinkthatfootprint.com/the-30-day-shrink-video-series
 
 * Berufsspezifische Massnahmen: Lokführer:innen fahren vorausschauend, Informatiker:innen dimensionieren Serverleistungen möglichst klein (?), Immobilienverwaltung wählt für Renovation / Neubau gebrauchte Fenster und Recyclingbeton... (Gibt bei der SBB bereits Schulungen für energiesparende Fahrweise von Zügen, damit können jährlich 1500 t CO2-Emissionen gespart werden).
